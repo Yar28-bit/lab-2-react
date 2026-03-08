@@ -1,0 +1,19 @@
+/* Робимо так, щоб body займав всю ширину і висоту вікна */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #e0e0e0; /* Той самий сірий фон */
+  
+  /* Магія центрування */
+  display: flex;
+  justify-content: center; /* Центрує по горизонталі */
+}
+
+/* Переконуємось, що контейнер React теж розтягнутий */
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

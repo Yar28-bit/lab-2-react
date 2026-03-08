@@ -1,0 +1,76 @@
+/* --- Загальні налаштування --- */
+body {
+  background-color: #e0e0e0; /* Сірий фон позаду "аркуша" */
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Контейнер, що імітує аркуш А4 */
+.resume-container {
+  max-width: 900px;     /* Ширина приблизно як А4 */
+  margin: 30px auto;    /* Відцентрувати по горизонталі */
+  background-color: #fff; /* Білий колір аркуша */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* Тінь для об'єму */
+  overflow: hidden; /* Щоб фон сайдбару не вилазив */
+}
+
+/* Стилі для заголовків (фіолетовий колір як у прикладі) */
+h1 {
+  color: #3f51b5; /* Фіолетово-синій */
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #3f51b5;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid #3f51b5; /* Лінія під заголовком */
+  padding-bottom: 5px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+/* Стиль для HEADER компонента */
+header {
+  padding: 30px 40px;
+}
+
+/* --- Налаштування двох колонок (Flexbox) --- */
+.two-column-layout {
+  display: flex; /* Вмикаємо режим колонок */
+  border-top: 1px solid #ddd;
+}
+
+/* ЛІВА КОЛОНКА (Сайдбар) */
+.sidebar {
+  flex: 1; /* Займає 1 частину ширини (вужча) */
+  background-color: #f4f7f6; /* Світло-сірий фон як у прикладі */
+  padding: 0 30px 30px 30px; /* Відступи всередині */
+}
+
+/* ПРАВА КОЛОНКА (Основна) */
+.main-content {
+  flex: 2; /* Займає 2 частини ширини (ширша) */
+  padding: 0 40px 30px 40px;
+}
+
+/* --- Дрібні стилі для списків та контактів --- */
+ul {
+  padding-left: 20px; /* Відступ для крапок списку */
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+address {
+  font-style: normal; /* Щоб адреса не була курсивом */
+}
+
+address p {
+  margin: 5px 0;
+}
